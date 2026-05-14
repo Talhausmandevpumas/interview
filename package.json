@@ -1,0 +1,17 @@
+{
+  "name": "pratice_for_interview",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon src/index.js "
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
